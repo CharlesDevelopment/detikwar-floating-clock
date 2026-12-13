@@ -1,0 +1,26 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+
+# Local SDK path
+local.properties
+
+# Keystore & signing credentials (keep out of version control)
+signing/
+*.jks
+*.keystore
+keystore.properties
+
+# Binary APK/AAB artifacts (distribute via GitHub Releases)
+*.apk
+*.ap_
+*.aab
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

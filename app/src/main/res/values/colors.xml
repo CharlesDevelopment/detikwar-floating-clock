@@ -1,0 +1,17 @@
+<resources>
+    <color name="bg_app">#12151A</color>
+    <color name="bg_surface">#1F232A</color>
+    <color name="bg_surface_elevated">#282D37</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8C0CC</color>
+    <color name="overlay_secondary">#E2E8F0</color>
+    <color name="text_marker">#CBD5E1</color>
+    <color name="track_inactive">#A5B1C2</color>
+    <color name="border_subtle">#4A5464</color>
+    <color name="accent_crimson">#FF5C58</color>
+    <color name="overlay_crimson">#FF8581</color>
+    <color name="accent_cta">#C62828</color>
+    <color name="status_synced">#34D399</color>
+    <color name="status_syncing">#FBBF24</color>
+    <color name="status_error_text">#FF8A86</color>
+</resources>
